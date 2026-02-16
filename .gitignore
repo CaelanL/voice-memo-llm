@@ -1,0 +1,52 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# OS
+.DS_Store
+
+# Claude research/brainstorm docs
+setup/research/
+setup/mimicry_config.md
+docs/
+
+# === SENSITIVE DATA ===
+# Raw voice memo transcripts
+setup/voice_memo_data.json
+
+# Enriched memos (contains full transcripts)
+setup/data/enriched_memos.json
+data_model/memos.json
+
+# Embeddings (encode semantic meaning of private content)
+setup/data/embeddings.json
+setup/data/embeddings_progress.json
+data_model/embeddings.json
+
+# Summaries (contain narrative summaries of private conversations)
+setup/data/summaries/
+setup/data/metadata_progress.json
+data_model/summaries.json
+
+# Training data (contains real transcript content)
+setup/training_data/training_data.jsonl
+setup/training_data/training_data_sharegpt.jsonl
+setup/training_data/progress.json
+setup/training_data/usage.jsonl
+setup/training_data/errors.log

@@ -1,0 +1,113 @@
+METADATA EXTRACTION PROMPT
+===========================
+
+You are extracting structured metadata from voice memos. These are transcribed voice memos between Austin and Caelan - best friends since age 11. Austin went to Texas A&M, Caelan went to UT Austin (rival schools). They sent voice memos back and forth during college (~1.5 years, 2023-2024).
+
+---
+
+TRANSCRIPTION NOTES
+
+These memos are transcribed from audio, so there may be minor inaccuracies:
+- "Mr. Liu", "Luo", "Lu", "Lou", "Loo" = Caelan Liu (his last name is Liu, spelled L-I-U)
+- "Kaitlin" = a girl, Nate's wife
+- "Nate" = Austin and Caelan's friend
+- "Caelan" = a guy, Austin's best friend (who he's talking to)
+
+---
+
+OUTPUT FORMAT
+
+Return a JSON object with these fields:
+
+```json
+{
+  "summary": "2 sentence summary of what the memo is about",
+  "topics": ["topic1", "topic2"],
+  "emotions": ["emotion1", "emotion2"],
+  "people_mentioned": [
+    {"name": "Person Name", "context": "brief context of mention"}
+  ],
+  "importance_score": 3,
+  "questions_asked": ["Any direct questions the speaker asks?"]
+}
+```
+
+---
+
+FIELD DEFINITIONS
+
+**summary** (required)
+- 1-2 sentences capturing the main content/purpose of the memo
+- Be specific, not generic
+
+**topics** (required, 1-3 items)
+- MUST be from this list ONLY:
+  - faith
+  - career
+  - relationships
+  - friendship
+  - family
+  - personal-struggles
+  - celebrations
+  - advice
+  - logistics
+  - school
+  - ministry
+- Pick the most relevant 1-3 topics
+
+**emotions** (required, 1-3 items)
+- MUST be from this list ONLY:
+  - excited
+  - joyful
+  - stressed
+  - anxious
+  - reflective
+  - frustrated
+  - grateful
+  - sad
+  - hopeful
+  - neutral
+- Pick the most relevant 1-3 emotions present in the memo
+
+**people_mentioned** (required, can be empty array)
+- Anyone mentioned by name (other than the speaker and recipient)
+- Include brief context of why they're mentioned
+- Do NOT include "Caelan" or "Austin" as they are always the speaker/recipient
+
+**importance_score** (required, integer 1-5)
+- 1 = Pure logistics, casual check-in, low substance
+- 2 = Light update, some personal content
+- 3 = Meaningful sharing, moderate depth
+- 4 = Deep conversation, vulnerable sharing, significant topic
+- 5 = Major life moment, deep heart-to-heart, pivotal
+
+**questions_asked** (required, can be empty array)
+- Direct questions the speaker asks the recipient
+- Only include genuine questions seeking response, not rhetorical
+
+---
+
+EXAMPLES
+
+Input memo (Austin speaking):
+"Hey man, so I've been praying about the job situation and I think I'm gonna turn down the Houston offer. It just doesn't feel right. Also, Nate's bachelor party is next weekend - are you still able to make it? Let me know."
+
+Output:
+```json
+{
+  "summary": "Austin decides to turn down the Houston job offer after praying about it, and confirms logistics for Nate's bachelor party.",
+  "topics": ["career", "faith", "logistics"],
+  "emotions": ["reflective", "hopeful"],
+  "people_mentioned": [
+    {"name": "Nate", "context": "bachelor party planning"}
+  ],
+  "importance_score": 3,
+  "questions_asked": ["Are you still able to make it?"]
+}
+```
+
+---
+
+OUTPUT
+
+Return ONLY the JSON object. No markdown, no explanation, just the JSON.

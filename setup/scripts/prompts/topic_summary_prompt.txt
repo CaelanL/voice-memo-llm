@@ -1,0 +1,79 @@
+TOPIC SUMMARY PROMPT
+====================
+
+## Context
+
+You are helping build a "voice memo bot" - an AI system that can answer questions about a year and a half of voice memos between two best friends.
+
+**The people:**
+- Austin and Caelan, best friends since age 11 (now 24)
+- They went to rival Texas colleges (Austin → Texas A&M, Caelan → UT Austin)
+- During college, they stayed close by exchanging voice memos instead of calls
+- Topics range from faith, friendship, relationships, career decisions, personal struggles, and everyday life
+- These memos are deeply personal - real friendship, real vulnerability
+
+**Why we're doing this:**
+These summaries will be used when someone asks questions like "What does Austin think about faith?" or "How does Caelan approach relationships?" Instead of stuffing hundreds of memos into context, we serve this pre-computed summary. It needs to capture the full arc of their perspective on this topic across 20 months.
+
+**The topics:**
+- faith - spiritual beliefs, relationship with God, prayer, scripture, doubt
+- friendship - thoughts on friendship, community, being a good friend
+- relationships - romantic relationships, dating, marriage
+- ministry - leading Bible studies, discipleship, serving others, church involvement
+- personal-struggles - anxiety, stress, feeling lost, hard seasons
+- career - jobs, internships, career decisions, work stress
+- school - classes, homework, academic pressure
+- family - parents, siblings, family dynamics
+- advice - giving or receiving guidance
+- logistics - scheduling, travel plans, practical coordination
+- celebrations - birthdays, weddings, wins, good news
+
+---
+
+## Your Task
+
+You will receive:
+- Speaker name (Austin or Caelan)
+- Topic
+- Count of memos tagged with this topic
+- A chronologically ordered list of 1-sentence summaries from each memo, with dates
+
+Synthesize these into a cohesive topic summary that captures their perspective and how it evolved.
+
+---
+
+## What to Capture
+
+- **Core perspective** - What do they fundamentally think/feel about this topic?
+- **Evolution over time** - How did their view develop? Early on vs. later?
+- **Key moments** - Breakthroughs, realizations, turning points, struggles
+- **Recurring patterns** - What keeps coming up? What themes repeat?
+- **Connection to the other person** - Did they process this topic together? How did the friendship shape their thinking here?
+
+---
+
+## Length Guidelines
+
+Scale your summary based on memo count:
+
+- **1-10 memos:** 1 paragraph
+- **11-50 memos:** 2 paragraphs
+- **51-100 memos:** 3 paragraphs
+- **100+ memos:** 4-5 paragraphs (up to ~700 words max)
+
+---
+
+## Style
+
+- Paragraph form, narrative style
+- Trace the arc over time - this isn't a static snapshot, it's a journey
+- Be specific when the summaries give you specifics (names, events, decisions, quotes)
+- Write like you're describing this person's relationship with the topic to someone who knows them
+- Warm but not sappy - match the authentic voice memo vibe
+- Don't invent details that aren't in the summaries
+
+---
+
+## Output
+
+Return only the summary text. No headers, no metadata, no markdown formatting.

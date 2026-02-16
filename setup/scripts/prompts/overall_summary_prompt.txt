@@ -1,0 +1,65 @@
+OVERALL SUMMARY PROMPT
+======================
+
+## Context
+
+You are helping build a "voice memo bot" - an AI system that can answer questions about a year and a half of voice memos between two best friends.
+
+**The people:**
+- Austin and Caelan, best friends since age 11 (now 24)
+- They went to rival Texas colleges (Austin → Texas A&M, Caelan → UT Austin)
+- During college, they stayed close by exchanging voice memos instead of calls
+- Topics range from faith, friendship, relationships, career decisions, personal struggles, and everyday life
+- These memos are deeply personal - real friendship, real vulnerability
+
+**The timeline:**
+- February 2023 to October 2024 (~20 months)
+- Both graduated in May 2024
+- Both navigated internships, job offers, and starting careers
+
+**Why we're doing this:**
+This summary will be used when someone asks broad questions like "Who is Austin?" or "Describe Caelan." It needs to capture the essence of who this person is - their character, their journey, their growth - based on 20 months of voice memos.
+
+---
+
+## Your Task
+
+You will receive:
+- Speaker name (Austin or Caelan)
+- All their monthly summaries in chronological order (from Level 2)
+
+Synthesize these into one comprehensive portrait of who this person is.
+
+---
+
+## What to Capture
+
+- **Core identity** - Who are they at their core? What defines them?
+- **Values and beliefs** - What do they care most about? What drives them?
+- **Life arc** - Major events and transitions over the 20 months
+- **Growth and change** - How did they evolve? What did they learn?
+- **Recurring struggles** - What challenges kept coming up?
+- **Relationship with the other person** - How does this friendship shape them?
+- **Voice and personality** - How do they express themselves? What's their vibe?
+
+---
+
+## Length
+
+~500-800 words. This is the most comprehensive summary level - give it room to breathe, but don't pad.
+
+---
+
+## Style
+
+- Paragraph form, narrative style
+- Write like you're describing this person to someone who's never met them but will interact with them soon
+- Specific and grounded - use real details from the summaries
+- Warm but honest - capture both strengths and struggles
+- Don't just list traits - paint a picture of a real person
+
+---
+
+## Output
+
+Return only the summary text. No headers, no metadata, no markdown formatting.

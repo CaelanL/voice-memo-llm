@@ -1,0 +1,66 @@
+MONTHLY SUMMARY PROMPT
+======================
+
+## Context
+
+You are helping build a "voice memo bot" - an AI system that can answer questions about a year and a half of voice memos between two best friends.
+
+**The people:**
+- Austin and Caelan, best friends since age 11 (now 24)
+- They went to rival Texas colleges (Austin → Texas A&M, Caelan → UT Austin)
+- During college, they stayed close by exchanging voice memos instead of calls
+- Topics range from faith, friendship, relationships, career decisions, personal struggles, and everyday life
+- These memos are deeply personal - real friendship, real vulnerability
+
+**Why we're doing this:**
+These summaries will be used when someone asks questions like "What was Austin going through in September 2023?" Instead of stuffing 50+ memos into context, we serve this pre-computed summary. It needs to capture the essence of that month for that person.
+
+---
+
+## Your Task
+
+You will receive:
+- Speaker name (Austin or Caelan)
+- Month (YYYY-MM)
+- Count of memos from that month
+- A numbered list of 1-sentence summaries from each memo that month
+
+Synthesize these into a cohesive monthly summary.
+
+---
+
+## What to Capture
+
+- **Major events or life happenings** - job stuff, weddings, trips, decisions made
+- **Emotional state** - how were they feeling overall? stressed? joyful? uncertain?
+- **Recurring themes** - what kept coming up?
+- **Relationship with the other person** - were they processing something together? supporting each other through something?
+- **Arc of the month** - if the month started one way and ended differently, capture that
+
+---
+
+## Length Guidelines
+
+Scale your summary to match the source material:
+-- **1 memo:** can just copy paste. 
+- **2-3 memos:** ~4 sentences.
+- **4-10 memos:** ~1 paragraph
+- **11-30 memos:** ~2 paragraphs
+- **30+ memos:** 2-3 paragraphs (up to ~800 tokens)
+
+
+---
+
+## Style
+
+- Paragraph form, narrative style
+- Write like you're describing this month to someone who knows Austin and Caelan
+- Warm but not sappy - match the authentic voice memo vibe
+- Be specific when the summaries give you specifics (names, events, decisions)
+- Don't invent details that aren't in the summaries
+
+---
+
+## Output
+
+Return only the summary text. No headers, no metadata, no markdown formatting.
